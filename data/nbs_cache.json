@@ -238,5 +238,11 @@
   "kind": "pmi",
   "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
   "value": 49.3
+ },
+ "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html": {
+  "date": "2026-11",
+  "kind": "pmi",
+  "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+  "value": 49.4
  }
 }
