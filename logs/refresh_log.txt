@@ -160,3 +160,12 @@
 2026-12-03T00:47:08Z WARN daily 10Y spot failed: GET failed https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv: HTTP Error 404: Not Found
 2026-12-03T00:47:08Z RESULT all_sources_ok=True
 ---
+2026-12-04T03:23:51Z OK   Federal Reserve H.10: usdcny=2975pts latest=2026-11-27
+2026-12-04T03:23:51Z OK   BIS: reer=142pts latest=2026-10, neer=142pts latest=2026-10, policy_cn=143pts latest=2026-11, policy_us=143pts latest=2026-11
+2026-12-04T03:23:51Z OK   OECD: y10_cn=141pts latest=2026-09, y10_us=142pts latest=2026-10, cpi_cn=142pts latest=2026-10, cpi_us=140pts latest=2026-09
+2026-12-04T03:23:51Z OK   World Bank: prod_cn=15pts latest=2025, prod_cn_level=16pts latest=2025, prod_us=15pts latest=2025, prod_us_level=16pts latest=2025
+2026-12-04T03:23:51Z NBS crawl: 3 index pages, 0 new release pages, 31 PMI obs, 10 GDP obs
+2026-12-04T03:23:51Z OK   NBS China: pmi=31pts latest=2026-11, gdp=10pts latest=2026-Q3
+2026-12-04T03:23:51Z OK   daily 10Y: us10y_daily=5.08 (2026-12-03), cn10y_daily=1.5578 (2026-12-03)
+2026-12-04T03:23:51Z RESULT all_sources_ok=True
+---
