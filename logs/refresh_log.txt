@@ -286,3 +286,12 @@
 2026-12-17T08:40:14Z OK   daily 10Y: us10y_daily=4.9 (2026-12-16), cn10y_daily=1.5018 (2026-12-16)
 2026-12-17T08:40:14Z RESULT all_sources_ok=True
 ---
+2026-12-18T08:34:15Z OK   Federal Reserve H.10: usdcny=2985pts latest=2026-12-11
+2026-12-18T08:34:15Z OK   BIS: reer=143pts latest=2026-11, neer=143pts latest=2026-11, policy_cn=143pts latest=2026-11, policy_us=143pts latest=2026-11
+2026-12-18T08:34:15Z OK   OECD: y10_cn=142pts latest=2026-10, y10_us=143pts latest=2026-11, cpi_cn=143pts latest=2026-11, cpi_us=141pts latest=2026-11
+2026-12-18T08:34:15Z FAIL World Bank: GET failed https://api.worldbank.org/v2/country/CHN;USA/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=500&date=2005:2026: The read operation timed out
+2026-12-18T08:34:15Z NBS crawl: 3 index pages, 0 new release pages, 31 PMI obs, 10 GDP obs
+2026-12-18T08:34:15Z OK   NBS China: pmi=31pts latest=2026-11, gdp=10pts latest=2026-Q3
+2026-12-18T08:34:15Z OK   daily 10Y: us10y_daily=4.99 (2026-12-17), cn10y_daily=1.4908 (2026-12-17)
+2026-12-18T08:34:15Z RESULT all_sources_ok=False
+---
