@@ -340,3 +340,12 @@
 2026-12-23T08:56:43Z OK   daily 10Y: us10y_daily=5.02 (2026-12-22), cn10y_daily=1.5207 (2026-12-22)
 2026-12-23T08:56:43Z RESULT all_sources_ok=True
 ---
+2026-12-24T09:03:42Z OK   Federal Reserve H.10: usdcny=2990pts latest=2026-12-18
+2026-12-24T09:03:42Z FAIL BIS: GET failed https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.R.B.CN?startPeriod=2015-01&format=csv: HTTP Error 503: Service Unavailable
+2026-12-24T09:03:42Z OK   OECD: y10_cn=142pts latest=2026-10, y10_us=143pts latest=2026-11, cpi_cn=143pts latest=2026-11, cpi_us=141pts latest=2026-11
+2026-12-24T09:03:42Z FAIL World Bank: GET failed https://api.worldbank.org/v2/country/CHN;USA/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=500&date=2005:2026: The read operation timed out
+2026-12-24T09:03:42Z NBS crawl: 3 index pages, 0 new release pages, 31 PMI obs, 10 GDP obs
+2026-12-24T09:03:42Z OK   NBS China: pmi=31pts latest=2026-11, gdp=10pts latest=2026-Q3
+2026-12-24T09:03:42Z OK   daily 10Y: us10y_daily=5.03 (2026-12-23), cn10y_daily=1.5211 (2026-12-23)
+2026-12-24T09:03:42Z RESULT all_sources_ok=False
+---
