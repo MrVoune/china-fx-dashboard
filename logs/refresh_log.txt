@@ -421,3 +421,12 @@
 2027-01-01T09:58:13Z WARN daily 10Y spot failed: GET failed https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv: HTTP Error 404: Not Found
 2027-01-01T09:58:13Z RESULT all_sources_ok=False
 ---
+2027-01-02T09:25:50Z OK   Federal Reserve H.10: usdcny=2994pts latest=2026-12-24
+2027-01-02T09:25:50Z FAIL BIS: GET failed https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.R.B.CN?startPeriod=2015-01&format=csv: HTTP Error 503: Service Unavailable
+2027-01-02T09:25:50Z OK   OECD: y10_cn=142pts latest=2026-10, y10_us=143pts latest=2026-11, cpi_cn=143pts latest=2026-11, cpi_us=141pts latest=2026-11
+2027-01-02T09:25:50Z OK   World Bank: prod_cn=15pts latest=2025, prod_cn_level=16pts latest=2025, prod_us=15pts latest=2025, prod_us_level=16pts latest=2025
+2027-01-02T09:25:50Z NBS crawl: 3 index pages, 0 new release pages, 31 PMI obs, 10 GDP obs
+2027-01-02T09:25:50Z OK   NBS China: pmi=31pts latest=2026-11, gdp=10pts latest=2026-Q3
+2027-01-02T09:25:50Z WARN daily 10Y spot failed: GET failed https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv: HTTP Error 404: Not Found
+2027-01-02T09:25:50Z RESULT all_sources_ok=False
+---
